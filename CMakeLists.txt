@@ -9,6 +9,7 @@ endif()
 find_package(rosidl_default_generators REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Person.msg"
+  "srv/Query.srv" 
 )
 
 find_package(ament_cmake REQUIRED)
